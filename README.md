@@ -9,12 +9,11 @@ Je conçois et teste des systèmes mécatroniques, de la CAO à la mesure.
 - **Automatisation** : TwinCAT (Beckhoff), automates, Arduino, ESP32
 - **Fabrication** : usinage CNC (CFC de mécanicien de production)
 
-## Projets
 | Projet | Domaine | État |
 |---|---|---|
-| Robot « Balle en cavale » | Mécatronique, ESP32 | 🔜 Bientôt publié |
-| Banc de mesure de force | Mesure, LabVIEW | 📋 Prévu |
+| Banc de mesure de force | Mesure, LabVIEW | 🔜 En cours |
 | Capabilité de pièces imprimées en 3D | Qualité, statistiques | 📋 Prévu |
+| Banc d'endurance | Test, automatisation | 📋 Prévu |
 
 ## Langues
 Français et portugais (langues maternelles), anglais (C1)
