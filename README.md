@@ -20,4 +20,4 @@ Je conçois et teste des systèmes mécatroniques, de la CAO à la mesure.
 Français et portugais (langues maternelles), anglais (C1)
 
 ## Contact
-[LinkedIn]([https://www.linkedin.com/in/TON-LIEN](https://www.linkedin.com/in/gabriel-faria-de-lima-857b71209)) · gabriel.frdlm04@gmail.com
+[LinkedIn](https://www.linkedin.com/in/gabriel-faria-de-lima-857b71209) · gabriel.frdlm04@gmail.com
